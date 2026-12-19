@@ -29,7 +29,7 @@ Built an evaluation platform to assess security risks in tool-using AI agents. I
 
 Developed a graph-based attack path analysis and containment recommendation tool to identify low-disruption remediation strategies. Successfully eliminated all simulated attack paths to a protected database by revoking two access tokens while maintaining service availability.
 
-[Watch Demo](https://youtu.be/5japZL1Lotc) | [Evaluation Scenarios](https://github.com/SiriPaidipalli/ChainBreak#evaluation)
+[Evaluation Scenarios](https://github.com/SiriPaidipalli/ChainBreak#evaluation)
 
 ### [AI-Powered Phishing Email Detector](https://github.com/SiriPaidipalli/AI-Powered-Phishing-Email-Detector) | Detection Engineering
 
