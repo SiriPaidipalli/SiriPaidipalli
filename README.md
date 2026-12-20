@@ -55,8 +55,6 @@ Conducted an application security assessment against OWASP ASVS using static and
 
 Contributing to an open-source nonprofit by integrating automated security and software quality checks into GitHub Actions workflows, including static application security testing, linting, unit testing, code coverage, and build validation.
 
-[View Contribution](https://github.com/saayam-for-all/request/pull/108)
-
 ### Student Researcher | WSPR Lab, NC State University
 
 Contributed to software supply chain security research examining how practitioners establish and maintain trust in open-source dependencies. Developed Python automation to analyze dependency adoption across hundreds of GitHub repositories and support practitioner recruitment.
